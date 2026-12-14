@@ -1,0 +1,49 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model Checkpoints
+models/*.pth
+models/*.pt
+models/*.pkl
+
+# Dataset
+# Uncomment if you do not want to upload datasets
+# data/*.csv
+
+# Training Results
+# Keep generated plots if they are required for submission
+results/*.log
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Environment Variables
+.env
+.env.*
+
+# Keep example environment file if needed
+!.env.example
